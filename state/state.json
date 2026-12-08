@@ -61,6 +61,48 @@
           "reminded_for": "2026-11-14T12:00:00+08:00",
           "status": "waitlist",
           "title": "Laser Cutting Starter Session @ Woodlands Library | MakeIT"
+        },
+        "5983648": {
+          "first_seen": "2026-12-08T21:39:17+08:00",
+          "last_seen": "2026-12-08",
+          "reminded_for": null,
+          "status": "not_open",
+          "title": "3D Starter Session @ Woodlands Library | MakeIT"
+        },
+        "5983653": {
+          "first_seen": "2026-12-08T21:39:17+08:00",
+          "last_seen": "2026-12-08",
+          "reminded_for": null,
+          "status": "not_open",
+          "title": "3D Starter Session @ Woodlands Library | MakeIT"
+        },
+        "5983755": {
+          "first_seen": "2026-12-08T21:39:17+08:00",
+          "last_seen": "2026-12-08",
+          "reminded_for": null,
+          "status": "not_open",
+          "title": "3D Starter Session @ Jurong Library | MakeIT"
+        },
+        "5983758": {
+          "first_seen": "2026-12-08T21:39:17+08:00",
+          "last_seen": "2026-12-08",
+          "reminded_for": null,
+          "status": "not_open",
+          "title": "3D Starter Session @ Jurong Library | MakeIT"
+        },
+        "5983772": {
+          "first_seen": "2026-12-08T21:39:17+08:00",
+          "last_seen": "2026-12-08",
+          "reminded_for": null,
+          "status": "not_open",
+          "title": "Laser Cutting Starter Session @ Jurong Library | MakeIT"
+        },
+        "5983773": {
+          "first_seen": "2026-12-08T21:39:17+08:00",
+          "last_seen": "2026-12-08",
+          "reminded_for": null,
+          "status": "not_open",
+          "title": "Laser Cutting Starter Session @ Woodlands Library | MakeIT"
         }
       },
       "last_error": null
@@ -152,6 +194,41 @@
           "reminded_for": null,
           "status": "not_open",
           "title": "Sewing Starter Session @ Woodlands Library | MakeIT"
+        },
+        "5983646": {
+          "first_seen": "2026-12-08T21:39:17+08:00",
+          "last_seen": "2026-12-08",
+          "reminded_for": null,
+          "status": "not_open",
+          "title": "Sewing Starter Session @ Tampines Library | MakeIT"
+        },
+        "5983650": {
+          "first_seen": "2026-12-08T21:39:17+08:00",
+          "last_seen": "2026-12-08",
+          "reminded_for": null,
+          "status": "not_open",
+          "title": "Sewing Starter Session @ Punggol Library | MakeIT"
+        },
+        "5983654": {
+          "first_seen": "2026-12-08T21:39:17+08:00",
+          "last_seen": "2026-12-08",
+          "reminded_for": null,
+          "status": "not_open",
+          "title": "Sewing Starter Session @ Jurong Library | MakeIT"
+        },
+        "5983770": {
+          "first_seen": "2026-12-08T21:39:17+08:00",
+          "last_seen": "2026-12-08",
+          "reminded_for": null,
+          "status": "not_open",
+          "title": "Sewing Starter Session @ Punggol Library | MakeIT"
+        },
+        "5983775": {
+          "first_seen": "2026-12-08T21:39:17+08:00",
+          "last_seen": "2026-12-08",
+          "reminded_for": null,
+          "status": "not_open",
+          "title": "Sewing Starter Session @ Jurong Library | MakeIT"
         }
       },
       "last_error": null
